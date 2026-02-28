@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Strategist | Who Actually Worked at YouTube</title>
+    <meta name="description" content="YouTube strategy from someone who actually worked at YouTube. Get insider knowledge to grow your channel.">
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --red: #FF0000;
+            --dark: #0F0F0F;
+            --white: #FFFFFF;
+            --light-gray: #F9F9F9;
+            --text-gray: #606060;
+            --font-main: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--dark);
+            background: var(--white);
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--dark);
+            text-decoration: none;
+        }
+
+        .logo span {
+            color: var(--red);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--text-gray);
+            font-weight: 500;
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--dark);
+        }
+
+        /* Header / Hero */
+        header {
+            text-align: center;
+            padding: 6rem 2rem 4rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .badge {
+            display: inline-block;
+            background: var(--red);
+            color: var(--white);
+            font-size: 0.8rem;
+            font-weight: 600;
+            padding: 0.35rem 1rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 1.5rem;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+            letter-spacing: -0.02em;
+        }
+
+        h1 .highlight {
+            color: var(--red);
+        }
+
+        .subtitle {
+            font-size: 1.25rem;
+            color: var(--text-gray);
+            max-width: 640px;
+            margin: 0 auto 2.5rem;
+        }
+
+        .cta-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 0.85rem 2rem;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            border: none;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .btn-primary {
+            background: var(--red);
+            color: var(--white);
+        }
+
+        .btn-secondary {
+            background: var(--light-gray);
+            color: var(--dark);
+        }
+
+        /* Services Section */
+        .services {
+            background: var(--light-gray);
+            padding: 5rem 2rem;
+        }
+
+        .services-inner {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 0.75rem;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--text-gray);
+            margin-bottom: 3rem;
+            font-size: 1.1rem;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .card {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+            transition: box-shadow 0.2s;
+        }
+
+        .card:hover {
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+        }
+
+        .card-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .card p {
+            color: var(--text-gray);
+            font-size: 0.95rem;
+        }
+
+        /* About Section */
+        .about {
+            padding: 5rem 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about p {
+            color: var(--text-gray);
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        footer p {
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.25rem;
+            }
+
+            .subtitle {
+                font-size: 1.05rem;
+            }
+
+            nav {
+                flex-direction: column;
+                gap: 1rem;
+            }
+
+            .nav-links {
+                gap: 1.25rem;
+            }
+
+            header {
+                padding: 4rem 1.5rem 3rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#" class="logo">YT<span>Strategy</span></a>
+        <ul class="nav-links">
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header>
+        <div class="badge">Former YouTube Employee</div>
+        <h1>The YouTube Strategist Who <span class="highlight">Actually Worked at YouTube</span></h1>
+        <p class="subtitle">Insider knowledge meets proven strategy. I spent years behind the scenes at YouTube — now I help creators and brands unlock real growth on the platform.</p>
+        <div class="cta-group">
+            <a href="#contact" class="btn btn-primary">Work With Me</a>
+            <a href="#services" class="btn btn-secondary">See Services</a>
+        </div>
+    </header>
+
+    <section class="services" id="services">
+        <div class="services-inner">
+            <h2 class="section-title">How I Can Help</h2>
+            <p class="section-subtitle">Strategy built on insider experience, not guesswork.</p>
+            <div class="cards">
+                <div class="card">
+                    <div class="card-icon">&#x1F4CA;</div>
+                    <h3>Channel Strategy</h3>
+                    <p>A tailored roadmap for your channel based on how YouTube actually recommends and surfaces content — straight from someone who saw it firsthand.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">&#x1F3AF;</div>
+                    <h3>Content Optimization</h3>
+                    <p>Titles, thumbnails, and metadata guidance rooted in how the platform really works, not recycled tips from the internet.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">&#x1F680;</div>
+                    <h3>Growth Consulting</h3>
+                    <p>Whether you're starting from zero or scaling past a million subscribers, get actionable advice backed by real platform insight.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <h2 class="section-title">Why Me?</h2>
+        <p>Most YouTube strategists learn from the outside looking in. I learned from the inside — working at YouTube, understanding the platform's goals, its systems, and what actually moves the needle for creators.</p>
+        <p>Now I bring that knowledge directly to you. No fluff, no recycled advice — just real strategy from real experience.</p>
+    </section>
+
+    <footer id="contact">
+        <p>&copy; 2026 YTStrategy. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
